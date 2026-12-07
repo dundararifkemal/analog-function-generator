@@ -1,0 +1,1 @@
+PASS: 36 mounted component values agree across the editable schematic, PCB, declared net table and BOM.

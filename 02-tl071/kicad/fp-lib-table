@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "FunctionGen")(type "KiCad")(uri "${KIPRJMOD}/FunctionGen.pretty")(options "")(descr "Local nominal THT footprints; verify actual parts")))

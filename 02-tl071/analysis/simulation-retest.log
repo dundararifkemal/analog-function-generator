@@ -1,0 +1,23 @@
+nominal 0 {'f_hz': np.float64(1578.7140842819551), 'ideal_f_hz': 1611.8633139909734, 'period_spread_pct': 0.2514792704752149, 'square_vpp': 19.980019980019982, 'triangle_vpp': 2.03352690264503, 'sine_vpp': 5.493051715863805, 'adjusted_vpp': 5.493051715863805, 'sine_thd_pct': 3.6734419848291373, 'square_duty_pct': 50.0, 'sine_dc_v': -0.0030155313737102937}
+nominal 25000 {'f_hz': np.float64(905.4866094076488), 'ideal_f_hz': 917.094644167278, 'period_spread_pct': 0.34657240581425436, 'square_vpp': 19.980019980019982, 'triangle_vpp': 2.020458148555751, 'sine_vpp': 5.470344367191425, 'adjusted_vpp': 5.470344367191425, 'sine_thd_pct': 3.634005968998108, 'square_duty_pct': 50.0, 'sine_dc_v': -0.0036495418495261778}
+nominal 50000 {'f_hz': np.float64(634.7112976837593), 'ideal_f_hz': 640.8613176108689, 'period_spread_pct': 0.38100964444257135, 'square_vpp': 19.980019980019982, 'triangle_vpp': 2.014672464641494, 'sine_vpp': 5.460283733534817, 'adjusted_vpp': 5.460283733534817, 'sine_thd_pct': 3.619178841022973, 'square_duty_pct': 50.0, 'sine_dc_v': -0.0027934675218484473}
+nominal 75000 {'f_hz': np.float64(488.7212130827431), 'ideal_f_hz': 492.5137903861307, 'period_spread_pct': 0.018686022115839238, 'square_vpp': 19.980019980019982, 'triangle_vpp': 2.011334206191042, 'sine_vpp': 5.45447667553216, 'adjusted_vpp': 5.45447667553216, 'sine_thd_pct': 3.609742686080942, 'square_duty_pct': 50.0, 'sine_dc_v': -0.0027229738851908686}
+nominal 100000 {'f_hz': np.float64(397.41184918041733), 'ideal_f_hz': 399.9360102383618, 'period_spread_pct': 0.3846190013904752, 'square_vpp': 19.980019980019982, 'triangle_vpp': 2.009167902702996, 'sine_vpp': 5.450707423323487, 'adjusted_vpp': 5.450707423323487, 'sine_thd_pct': 3.603175547287546, 'square_duty_pct': 49.98779296875, 'sine_dc_v': -0.0030993824960238656}
+startup_negative True 3.62
+startup_offset_only True 3.62
+supply_low True 3.32
+supply_high True 3.91
+temp_0 True 3.17
+temp_50 True 4.14
+load_10k True 3.62
+load_1M True 3.62
+offset_corner_pos True 3.63
+offset_corner_neg True 3.64
+timing_slow True 3.71
+timing_fast True 3.52
+slew_lower True 3.66
+shaper_corner True 3.63
+amplitude_0 True 3.62
+amplitude_half True 3.62
+amplitude_full True 3.62
+{'nominal_cases': 5, 'stress_cases': 17, 'stress_pass': 17, 'triangle_variation_pct': 1.2071867652044697, 'sine_variation_pct': 0.7747173953394023, 'nominal_max_thd_pct': 3.6734419848291373}

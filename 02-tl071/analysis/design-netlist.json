@@ -1,0 +1,425 @@
+{
+  "U1": {
+    "kind": "DIP8",
+    "value": "TL071CP",
+    "x": 8.89,
+    "y": 33.02,
+    "nets": {
+      "1": "",
+      "2": "GND",
+      "3": "THRESH",
+      "4": "-12V",
+      "5": "",
+      "6": "SQ",
+      "7": "+12V",
+      "8": ""
+    },
+    "desc": "DIP-8 op amp"
+  },
+  "C4": {
+    "kind": "C",
+    "value": "100n",
+    "x": 20.32,
+    "y": 27.94,
+    "nets": {
+      "1": "+12V",
+      "2": "GND"
+    },
+    "desc": "Local positive rail bypass"
+  },
+  "C5": {
+    "kind": "C",
+    "value": "100n",
+    "x": 8.89,
+    "y": 45.72,
+    "nets": {
+      "1": "-12V",
+      "2": "GND"
+    },
+    "desc": "Local negative rail bypass"
+  },
+  "U2": {
+    "kind": "DIP8",
+    "value": "TL071CP",
+    "x": 31.75,
+    "y": 33.02,
+    "nets": {
+      "1": "",
+      "2": "SUM2",
+      "3": "GND",
+      "4": "-12V",
+      "5": "",
+      "6": "TRI",
+      "7": "+12V",
+      "8": ""
+    },
+    "desc": "DIP-8 op amp"
+  },
+  "C6": {
+    "kind": "C",
+    "value": "100n",
+    "x": 43.18,
+    "y": 27.94,
+    "nets": {
+      "1": "+12V",
+      "2": "GND"
+    },
+    "desc": "Local positive rail bypass"
+  },
+  "C7": {
+    "kind": "C",
+    "value": "100n",
+    "x": 31.75,
+    "y": 45.72,
+    "nets": {
+      "1": "-12V",
+      "2": "GND"
+    },
+    "desc": "Local negative rail bypass"
+  },
+  "U3": {
+    "kind": "DIP8",
+    "value": "TL071CP",
+    "x": 54.61,
+    "y": 33.02,
+    "nets": {
+      "1": "",
+      "2": "SUM3",
+      "3": "SHAPE",
+      "4": "-12V",
+      "5": "",
+      "6": "SINE",
+      "7": "+12V",
+      "8": ""
+    },
+    "desc": "DIP-8 op amp"
+  },
+  "C8": {
+    "kind": "C",
+    "value": "100n",
+    "x": 66.03999999999999,
+    "y": 27.94,
+    "nets": {
+      "1": "+12V",
+      "2": "GND"
+    },
+    "desc": "Local positive rail bypass"
+  },
+  "C9": {
+    "kind": "C",
+    "value": "100n",
+    "x": 54.61,
+    "y": 45.72,
+    "nets": {
+      "1": "-12V",
+      "2": "GND"
+    },
+    "desc": "Local negative rail bypass"
+  },
+  "U4": {
+    "kind": "DIP8",
+    "value": "TL071CP",
+    "x": 77.47,
+    "y": 33.02,
+    "nets": {
+      "1": "",
+      "2": "ADJ",
+      "3": "WIPER",
+      "4": "-12V",
+      "5": "",
+      "6": "ADJ",
+      "7": "+12V",
+      "8": ""
+    },
+    "desc": "DIP-8 op amp"
+  },
+  "C10": {
+    "kind": "C",
+    "value": "100n",
+    "x": 88.9,
+    "y": 27.94,
+    "nets": {
+      "1": "+12V",
+      "2": "GND"
+    },
+    "desc": "Local positive rail bypass"
+  },
+  "C11": {
+    "kind": "C",
+    "value": "100n",
+    "x": 78.74,
+    "y": 45.72,
+    "nets": {
+      "1": "-12V",
+      "2": "GND"
+    },
+    "desc": "Local negative rail bypass"
+  },
+  "R1": {
+    "kind": "R",
+    "value": "33k",
+    "x": 31.75,
+    "y": 17.78,
+    "nets": {
+      "1": "SUM2",
+      "2": "FREQ_R"
+    },
+    "desc": "Minimum timing resistance"
+  },
+  "R2": {
+    "kind": "R",
+    "value": "100k",
+    "x": 8.89,
+    "y": 19.05,
+    "nets": {
+      "1": "SQ",
+      "2": "THRESH"
+    },
+    "desc": ""
+  },
+  "R3": {
+    "kind": "R",
+    "value": "10k",
+    "x": 8.89,
+    "y": 24.13,
+    "nets": {
+      "1": "TRI",
+      "2": "THRESH"
+    },
+    "desc": ""
+  },
+  "C1": {
+    "kind": "C",
+    "value": "47n",
+    "x": 31.75,
+    "y": 22.86,
+    "nets": {
+      "1": "SUM2",
+      "2": "TRI"
+    },
+    "desc": "Film timing capacitor, 5%"
+  },
+  "R12": {
+    "kind": "R",
+    "value": "10M",
+    "x": 31.75,
+    "y": 27.94,
+    "nets": {
+      "1": "SUM2",
+      "2": "TRI"
+    },
+    "desc": "DC feedback"
+  },
+  "R4": {
+    "kind": "R",
+    "value": "10k",
+    "x": 54.61,
+    "y": 17.78,
+    "nets": {
+      "1": "TRI",
+      "2": "SHAPE"
+    },
+    "desc": ""
+  },
+  "R5": {
+    "kind": "R",
+    "value": "5.6k",
+    "x": 54.61,
+    "y": 22.86,
+    "nets": {
+      "1": "DREF",
+      "2": "GND"
+    },
+    "desc": ""
+  },
+  "D1": {
+    "kind": "D",
+    "value": "1N4148",
+    "x": 54.61,
+    "y": 50.8,
+    "nets": {
+      "1": "SHAPE",
+      "2": "DREF"
+    },
+    "desc": "Pin 1 cathode"
+  },
+  "D2": {
+    "kind": "D",
+    "value": "1N4148",
+    "x": 54.61,
+    "y": 55.88,
+    "nets": {
+      "1": "DREF",
+      "2": "SHAPE"
+    },
+    "desc": "Pin 1 cathode"
+  },
+  "R6": {
+    "kind": "R",
+    "value": "10k",
+    "x": 66.04,
+    "y": 48.26,
+    "nets": {
+      "1": "SUM3",
+      "2": "GND"
+    },
+    "desc": ""
+  },
+  "R7": {
+    "kind": "R",
+    "value": "33k",
+    "x": 66.04,
+    "y": 53.34,
+    "nets": {
+      "1": "SUM3",
+      "2": "SINE"
+    },
+    "desc": ""
+  },
+  "R8": {
+    "kind": "R",
+    "value": "100R",
+    "x": 11.43,
+    "y": 12.7,
+    "nets": {
+      "1": "SQ",
+      "2": "SQ_OUT"
+    },
+    "desc": "Output isolation resistor; not short circuit protection"
+  },
+  "J2": {
+    "kind": "T2",
+    "value": "OUT SQ",
+    "x": 13.97,
+    "y": 5.08,
+    "nets": {
+      "1": "SQ_OUT",
+      "2": "GND"
+    },
+    "desc": "Output connector, opening toward top edge"
+  },
+  "R9": {
+    "kind": "R",
+    "value": "100R",
+    "x": 34.29,
+    "y": 12.7,
+    "nets": {
+      "1": "TRI",
+      "2": "TRI_OUT"
+    },
+    "desc": "Output isolation resistor; not short circuit protection"
+  },
+  "J3": {
+    "kind": "T2",
+    "value": "OUT TRI",
+    "x": 36.83,
+    "y": 5.08,
+    "nets": {
+      "1": "TRI_OUT",
+      "2": "GND"
+    },
+    "desc": "Output connector, opening toward top edge"
+  },
+  "R10": {
+    "kind": "R",
+    "value": "100R",
+    "x": 57.15,
+    "y": 12.7,
+    "nets": {
+      "1": "SINE",
+      "2": "SINE_OUT"
+    },
+    "desc": "Output isolation resistor; not short circuit protection"
+  },
+  "J4": {
+    "kind": "T2",
+    "value": "OUT SINE",
+    "x": 59.69,
+    "y": 5.08,
+    "nets": {
+      "1": "SINE_OUT",
+      "2": "GND"
+    },
+    "desc": "Output connector, opening toward top edge"
+  },
+  "R11": {
+    "kind": "R",
+    "value": "100R",
+    "x": 80.01,
+    "y": 12.7,
+    "nets": {
+      "1": "ADJ",
+      "2": "ADJ_OUT"
+    },
+    "desc": "Output isolation resistor; not short circuit protection"
+  },
+  "J5": {
+    "kind": "T2",
+    "value": "OUT ADJ",
+    "x": 82.55,
+    "y": 5.08,
+    "nets": {
+      "1": "ADJ_OUT",
+      "2": "GND"
+    },
+    "desc": "Output connector, opening toward top edge"
+  },
+  "C12": {
+    "kind": "C",
+    "value": "1u",
+    "x": 8.89,
+    "y": 53.34,
+    "nets": {
+      "1": "+12V",
+      "2": "GND"
+    },
+    "desc": "Bulk ceramic bypass"
+  },
+  "C13": {
+    "kind": "C",
+    "value": "1u",
+    "x": 31.75,
+    "y": 53.34,
+    "nets": {
+      "1": "-12V",
+      "2": "GND"
+    },
+    "desc": "Bulk ceramic bypass"
+  },
+  "J1": {
+    "kind": "T3",
+    "value": "POWER",
+    "x": 11.43,
+    "y": 63.5,
+    "nets": {
+      "1": "+12V",
+      "2": "GND",
+      "3": "-12V"
+    },
+    "desc": "Supply connector, opening toward bottom edge"
+  },
+  "J6": {
+    "kind": "T3",
+    "value": "FREQUENCY POT",
+    "x": 31.75,
+    "y": 63.5,
+    "nets": {
+      "1": "FREQ_R",
+      "2": "SQ",
+      "3": "SQ"
+    },
+    "desc": "External 100k linear pot; wiper tied to end"
+  },
+  "J7": {
+    "kind": "T3",
+    "value": "AMPLITUDE POT",
+    "x": 77.47,
+    "y": 63.5,
+    "nets": {
+      "1": "GND",
+      "2": "WIPER",
+      "3": "SINE"
+    },
+    "desc": "External 5k linear pot; wiper to U4"
+  }
+}
