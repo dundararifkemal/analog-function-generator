@@ -1,0 +1,32 @@
+{
+  "minimum_gaps_mm": {
+    "pad_pad": 0.84,
+    "copper_edge": 2.04,
+    "track_pad": 0.6314,
+    "screw_reserve_to_copper": 1.3195,
+    "track_track": 0.9814,
+    "screw_reserve_to_body": 1.78,
+    "courtyard_gap": 1.51,
+    "silk_outline_to_pad": 0.29
+  },
+  "comparisons": {
+    "pad_pad": 4510,
+    "copper_edge": 315,
+    "track_pad": 19328,
+    "screw_reserve_to_copper": 1260,
+    "track_track": 10641,
+    "screw_reserve_to_body": 144,
+    "courtyard_gap": 630,
+    "silk_outline_to_pad": 3366
+  },
+  "nets_with_single_width": 18,
+  "tracks": 216,
+  "centerline_cycle_rank": 0,
+  "board_mm": [
+    100.0,
+    70.0
+  ],
+  "via_count": 0,
+  "washer_reserve_radius_mm": 3.3,
+  "note": "Nominal geometry; text silkscreen, actual parts and native DRC are pending. Resistance assumption: 35um Cu, 20 C, hypothetical 50mA; no thermal validation."
+}

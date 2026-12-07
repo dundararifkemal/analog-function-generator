@@ -1,0 +1,8 @@
+(footprint "C" (version 20240108) (generator "pcbnew") (layer "F.Cu") (attr through_hole)
+(fp_text reference "REF**" (at 2.54 -2.45) (layer "F.SilkS") (effects (font (size .85 .85) (thickness .13))))
+(fp_text value "C" (at 2.54 2.55) (layer "F.Fab") (effects (font (size .85 .85) (thickness .13))))
+(fp_rect (start -0.7 -1.45) (end 5.78 1.45) (stroke (width 0.1) (type default)) (fill none) (layer "F.Fab"))
+(fp_rect (start -1.15 -1.7) (end 6.23 1.7) (stroke (width 0.05) (type default)) (fill none) (layer "F.CrtYd"))
+(pad "1" thru_hole circle (at 0 0) (size 1.8 1.8) (drill 0.8) (layers "*.Cu" "*.Mask") )
+(pad "2" thru_hole circle (at 5.08 0) (size 1.8 1.8) (drill 0.8) (layers "*.Cu" "*.Mask") )
+)

@@ -1,0 +1,8 @@
+{
+  "nominal_cases": 5,
+  "stress_cases": 18,
+  "stress_pass": 18,
+  "triangle_variation_pct": 2.8996626168333655,
+  "sine_variation_pct": 1.864348676654234,
+  "nominal_max_thd_pct": 3.82088188035236
+}

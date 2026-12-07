@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "filename": "FunctionGen.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.6,
+        "min_track_width": 0.7,
+        "min_through_hole_diameter": 0.4,
+        "min_via_diameter": 0.9,
+        "min_via_annular_width": 0.2
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.6,
+        "track_width": 0.7,
+        "via_diameter": 0.9,
+        "via_drill": 0.4
+      },
+      {
+        "name": "Power",
+        "clearance": 0.6,
+        "track_width": 1.0,
+        "via_diameter": 0.9,
+        "via_drill": 0.4
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "Power",
+        "pattern": "/GND"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/+12V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/-12V"
+      }
+    ],
+    "meta": {
+      "version": 3
+    }
+  }
+}

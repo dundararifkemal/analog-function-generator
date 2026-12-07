@@ -1,0 +1,24 @@
+nominal 0 {'f_hz': np.float64(706.8367905405552), 'ideal_f_hz': 757.5757575757575, 'period_spread_pct': 0.000630083576563697, 'square_vpp': 19.980019980019982, 'triangle_vpp': 2.0806499505041884, 'sine_vpp': 5.574732140952564, 'adjusted_vpp': 5.574732140952564, 'sine_thd_pct': 3.82088188035236, 'square_duty_pct': 50.01220703125, 'sine_dc_v': -0.0007437261379552515}
+nominal 25000 {'f_hz': np.float64(413.5661681843444), 'ideal_f_hz': 431.0344827586207, 'period_spread_pct': 0.0004334635784250942, 'square_vpp': 19.980019980019982, 'triangle_vpp': 2.047774589028511, 'sine_vpp': 5.517780291073487, 'adjusted_vpp': 5.517780291073487, 'sine_thd_pct': 3.741695510604575, 'square_duty_pct': 50.0732421875, 'sine_dc_v': -0.000755818016365109}
+nominal 50000 {'f_hz': np.float64(292.38869759685025), 'ideal_f_hz': 301.2048192771084, 'period_spread_pct': 7.37427230871376e-05, 'square_vpp': 19.980019980019982, 'triangle_vpp': 2.0340032284648446, 'sine_vpp': 5.493879216460836, 'adjusted_vpp': 5.493879216460836, 'sine_thd_pct': 3.7009012277253084, 'square_duty_pct': 50.0244140625, 'sine_dc_v': -0.0007572127848308116}
+nominal 75000 {'f_hz': np.float64(226.15910355277512), 'ideal_f_hz': 231.48148148148147, 'period_spread_pct': 8.146489262990626e-05, 'square_vpp': 19.980019980019982, 'triangle_vpp': 2.0263249868243802, 'sine_vpp': 5.480541521735599, 'adjusted_vpp': 5.480541521735599, 'sine_thd_pct': 3.676121630193549, 'square_duty_pct': 50.0244140625, 'sine_dc_v': -0.00075841940316735}
+nominal 100000 {'f_hz': np.float64(184.40322745007998), 'ideal_f_hz': 187.9699248120301, 'period_spread_pct': 0.00018431485415852143, 'square_vpp': 19.980019980019982, 'triangle_vpp': 2.0214377351551205, 'sine_vpp': 5.472047616181487, 'adjusted_vpp': 5.472047616181487, 'sine_thd_pct': 3.6595369955715022, 'square_duty_pct': 50.08544921875, 'sine_dc_v': -0.0007590308694729112}
+startup_negative True 3.7
+startup_offset_only True 3.7
+supply_low True 3.39
+supply_high True 4.0
+temp_0 True 3.26
+temp_50 True 4.19
+load_10k True 3.7
+load_1M True 3.7
+offset_corner_pos True 3.71
+offset_corner_neg True 3.72
+timing_slow True 3.79
+timing_fast True 3.61
+slew_lower True 3.79
+shaper_corner True 3.72
+bias_current_corner True 3.71
+amplitude_0 True 3.7
+amplitude_half True 3.7
+amplitude_full True 3.7
+{'nominal_cases': 5, 'stress_cases': 18, 'stress_pass': 18, 'triangle_variation_pct': 2.8996626168333655, 'sine_variation_pct': 1.864348676654234, 'nominal_max_thd_pct': 3.82088188035236}

@@ -1,0 +1,58 @@
+* Rev D - independent low-voltage function generator, generic UA741CP approximation
+* Not a vendor model; SPICE execution not available in the authoring environment.
+* Edit RFREQ=0.001..100k; POS=0.001..0.999; LOAD>=10k.
+.param RFREQ=50k POS=0.5 LOAD=100k
+VP vp 0 DC 12
+VN vn 0 DC -12
+R2 sq th 100k
+R3 tri th 10k
+XU1 th 0 vp vn sq OP_APPROX
+R1 sum2 fr 33k
+RV1 fr sq {RFREQ}
+C1 tri sum2 100n IC=0.02
+R12 tri sum2 10Meg
+XU2 0 sum2 vp vn tri OP_APPROX
+R4 tri shape 10k
+D1 dref shape D_APPROX
+D2 shape dref D_APPROX
+R5 dref 0 5.6k
+R6 sum3 0 10k
+R7 sine sum3 33k
+XU3 shape sum3 vp vn sine OP_APPROX
+RV2top sine wiper {5000*(1-POS)}
+RV2bottom wiper 0 {5000*POS}
+XU4 wiper adj vp vn adj OP_APPROX
+R8 sq sq_out 100
+R9 tri tri_out 100
+R10 sine sine_out 100
+R11 adj adj_out 100
+RL1 sq_out 0 {LOAD}
+RL2 tri_out 0 {LOAD}
+RL3 sine_out 0 {LOAD}
+RL4 adj_out 0 {LOAD}
+C4 vp 0 100n
+C5 vn 0 100n
+C6 vp 0 100n
+C7 vn 0 100n
+C8 vp 0 100n
+C9 vn 0 100n
+C10 vp 0 100n
+C11 vn 0 100n
+C12 vp 0 1u
+C13 vn 0 1u
+.model D_APPROX D(Is=2.52n N=1.73)
+* Generic finite gain (1e5), GBW 1 MHz, slew 0.5 V/us, approximate swing.
+* No vendor overload recovery, common-mode, current limit or supply-current model.
+* 80 nA is an illustrative input-bias assumption, not a measured device value.
+.subckt OP_APPROX p n vp vn out
+Bgm 0 st I={max(-0.0005,min(0.0005,0.0062831853*V(p,n)))}
+Ib1 p 0 DC 80n
+Ib2 n 0 DC 80n
+Rdom st 0 15.915494Meg
+Cdom st 0 1n
+Bclamp st 0 I={0.01*(max(V(st)-V(vp)+2,0)+min(V(st)-V(vn)-2,0))}
+Bout drv 0 V={max(V(vn)+2,min(V(vp)-2,V(st)))}
+Rout drv out 25
+.ends OP_APPROX
+.tran 0.5u 100m 50m 0.5u uic
+.end

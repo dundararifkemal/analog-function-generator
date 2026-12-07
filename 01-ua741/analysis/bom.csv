@@ -1,0 +1,39 @@
+Reference,Value,Footprint,Nominal standard reference (check actual part),Notes
+U1,UA741CP,FunctionGen:DIP8,Package_DIP:DIP-8_W7.62mm,DIP-8 op amp
+C4,100n,FunctionGen:C,Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm,Local positive rail bypass
+C5,100n,FunctionGen:C,Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm,Local negative rail bypass
+U2,UA741CP,FunctionGen:DIP8,Package_DIP:DIP-8_W7.62mm,DIP-8 op amp
+C6,100n,FunctionGen:C,Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm,Local positive rail bypass
+C7,100n,FunctionGen:C,Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm,Local negative rail bypass
+U3,UA741CP,FunctionGen:DIP8,Package_DIP:DIP-8_W7.62mm,DIP-8 op amp
+C8,100n,FunctionGen:C,Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm,Local positive rail bypass
+C9,100n,FunctionGen:C,Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm,Local negative rail bypass
+U4,UA741CP,FunctionGen:DIP8,Package_DIP:DIP-8_W7.62mm,DIP-8 op amp
+C10,100n,FunctionGen:C,Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm,Local positive rail bypass
+C11,100n,FunctionGen:C,Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm,Local negative rail bypass
+R1,33k,FunctionGen:R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,Minimum timing resistance
+R2,100k,FunctionGen:R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,
+R3,10k,FunctionGen:R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,
+C1,100n,FunctionGen:C,Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm,"Film timing capacitor, 5%"
+R12,10M,FunctionGen:R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,DC feedback
+R4,10k,FunctionGen:R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,
+R5,5.6k,FunctionGen:R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,
+D1,1N4148,FunctionGen:D,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,Pin 1 cathode
+D2,1N4148,FunctionGen:D,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,Pin 1 cathode
+R6,10k,FunctionGen:R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,
+R7,33k,FunctionGen:R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,
+R8,100R,FunctionGen:R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,Output isolation resistor; not short circuit protection
+J2,OUT SQ,FunctionGen:T2,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal","Output connector, opening toward top edge"
+R9,100R,FunctionGen:R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,Output isolation resistor; not short circuit protection
+J3,OUT TRI,FunctionGen:T2,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal","Output connector, opening toward top edge"
+R10,100R,FunctionGen:R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,Output isolation resistor; not short circuit protection
+J4,OUT SINE,FunctionGen:T2,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal","Output connector, opening toward top edge"
+R11,100R,FunctionGen:R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,Output isolation resistor; not short circuit protection
+J5,OUT ADJ,FunctionGen:T2,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal","Output connector, opening toward top edge"
+C12,1u,FunctionGen:C,Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm,Bulk ceramic bypass
+C13,1u,FunctionGen:C,Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm,Bulk ceramic bypass
+J1,POWER,FunctionGen:T3,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal","Supply connector, opening toward bottom edge"
+J6,FREQUENCY POT,FunctionGen:T3,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",External 100k linear pot; wiper tied to end
+J7,AMPLITUDE POT,FunctionGen:T3,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",External 5k linear pot; wiper to U4
+RV1,100k linear,Off-board panel mount,3-pin potentiometer,J6
+RV2,5k linear,Off-board panel mount,3-pin potentiometer,J7
